@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(python3)",
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\('src/agent/agent_optimized.py'\\).read\\(\\)\\); print\\('✓ Syntax OK'\\)\")",
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\('src/agent/agent_optimized.py'\\).read\\(\\)\\); print\\('Syntax OK'\\)\")",
+      "Bash(docker compose *)",
+      "Bash(python3 -m json.tool)",
+      "Bash(python3 -c \"import json; data = json.load\\(open\\('e:/Bittensor/2.5M/oro-main/data/suites/problem_suite_v3.json'\\)\\); print\\(f'Total problems: {len\\(data\\)}'\\); print\\(\\); import pprint; pprint.pprint\\(data[0] if data else 'No data'\\)\")",
+      "Read(//mnt/e/Bittensor/2.5M/**)"
+    ]
+  }
+}
